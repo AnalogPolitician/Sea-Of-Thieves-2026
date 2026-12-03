@@ -1,6 +1,6 @@
 # Sea Of Thieves
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://hsdvjnsvjnkl.com/Sea-Of-Thieves-2026)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Sea-Of-Thieves-2026)
 > #### Archive password: `2026`
 
 
